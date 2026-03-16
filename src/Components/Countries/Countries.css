@@ -3,3 +3,15 @@
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
+
+.visited-flags{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.visited-flags > img{
+    width: 100px;
+    height: 60px;
+}
